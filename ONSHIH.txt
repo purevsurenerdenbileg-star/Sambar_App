@@ -1,0 +1,8 @@
+1. Visual Studio 2022 (Community) суулгана: ".NET desktop development" сонгоно.
+2. Sambar.vbproj файл дээр хоёр дарж нээнэ.
+3. F5 дарж ажиллуулна.
+4. Мэдээлэл: data\ajiltan.csv (Excel-ээс "CSV UTF-8" гэж хадгална, тусгаарлагч нь ;)
+5. Зураг: data\zurag\ хавтсанд. Дуу: data\duu\ хавтсанд (.wav).
+6. Самбараас гарах: Ctrl + Q
+7. Бэлэн болгох: Build > Publish. Гарсан хавтсыг дэлгэцтэй компьютерт хуулна
+   (тэнд .NET 8 Desktop Runtime суусан байх ёстой). Интернет шаардлагагүй.

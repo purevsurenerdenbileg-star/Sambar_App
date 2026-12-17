@@ -1,0 +1,17 @@
+C:\Users\pc\Downloads\Sambar_v4\Sambar\bin\Debug\net10.0-windows\data\ajiltan.csv
+C:\Users\pc\Downloads\Sambar_v4\Sambar\bin\Debug\net10.0-windows\data\duu\ANHAARAH.txt
+C:\Users\pc\Downloads\Sambar_v4\Sambar\bin\Debug\net10.0-windows\data\zurag\ANHAARAH.txt
+C:\Users\pc\Downloads\Sambar_v4\Sambar\bin\Debug\net10.0-windows\Sambar.exe
+C:\Users\pc\Downloads\Sambar_v4\Sambar\bin\Debug\net10.0-windows\Sambar.deps.json
+C:\Users\pc\Downloads\Sambar_v4\Sambar\bin\Debug\net10.0-windows\Sambar.runtimeconfig.json
+C:\Users\pc\Downloads\Sambar_v4\Sambar\bin\Debug\net10.0-windows\Sambar.dll
+C:\Users\pc\Downloads\Sambar_v4\Sambar\bin\Debug\net10.0-windows\Sambar.pdb
+C:\Users\pc\Downloads\Sambar_v4\Sambar\obj\Debug\net10.0-windows\Sambar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc\Downloads\Sambar_v4\Sambar\obj\Debug\net10.0-windows\Sambar.AssemblyInfoInputs.cache
+C:\Users\pc\Downloads\Sambar_v4\Sambar\obj\Debug\net10.0-windows\Sambar.AssemblyInfo.vb
+C:\Users\pc\Downloads\Sambar_v4\Sambar\obj\Debug\net10.0-windows\Sambar.vbproj.CoreCompileInputs.cache
+C:\Users\pc\Downloads\Sambar_v4\Sambar\obj\Debug\net10.0-windows\Sambar.dll
+C:\Users\pc\Downloads\Sambar_v4\Sambar\obj\Debug\net10.0-windows\refint\Sambar.dll
+C:\Users\pc\Downloads\Sambar_v4\Sambar\obj\Debug\net10.0-windows\Sambar.pdb
+C:\Users\pc\Downloads\Sambar_v4\Sambar\obj\Debug\net10.0-windows\Sambar.genruntimeconfig.cache
+C:\Users\pc\Downloads\Sambar_v4\Sambar\obj\Debug\net10.0-windows\ref\Sambar.dll
